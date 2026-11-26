@@ -1,10 +1,6 @@
-# Robosim: ROS 2 Differential-Drive Robot Simulation
+ Robosim: ROS 2 Differential-Drive Robot Simulation
 
 A joystick-teleoperated differential-drive mobile robot simulated in **Gazebo Classic** using **ROS 2 Humble**. The robot includes a two-axis pan–tilt camera gimbal, an RGB camera, odometry, joint-state feedback, and RViz2 visualization. A custom maze-like environment contains reusable obstacle models stored alongside the simulation source.
-
-> **Project status:** Core simulation and integration have been tested on the development computer. Reproduction on a second computer is still pending.
->
-> **Before publishing:** Replace the repository URL and bringup launch filename placeholders below, confirm the topic names and joystick mappings, and document the licenses/attribution for downloaded models.
 
 ## Features
 
@@ -148,23 +144,6 @@ ros2 topic hz /camera/image_raw
 ```
 
 The expected camera image type is `sensor_msgs/msg/Image`, **not** `camera_msgs/msg/Image`. Actual topic names depend on the camera plugin's configuration.
-
-## Reproducibility checklist
-
-On a **different computer** with Ubuntu 22.04 / ROS 2 Humble:
-
-- [ ] Clone the repository into a fresh workspace.
-- [ ] Install dependencies using `rosdep` and the documented Gazebo Classic packages.
-- [ ] Build successfully with `colcon build --symlink-install`.
-- [ ] Bring up Gazebo, robot_state_publisher, controllers, joystick, and RViz2 with one launch command.
-- [ ] Confirm the intended world and all obstacle models/meshes/textures load.
-- [ ] Confirm differential-drive motion and odometry work.
-- [ ] Confirm pan/tilt commands and camera images work.
-- [ ] Confirm TF and RViz2 displays work.
-- [ ] Confirm clean shutdown without leftover `gzserver` processes.
-- [ ] Disconnect internet **after installation** and confirm the entire system can still start and operate.
-
-Capture the exact OS, package versions, launch command, pass/fail result, and any fixes required during this test.
 
 ## Troubleshooting
 
