@@ -1,1 +1,0 @@
-/home/rikka/my_ws/src/robosim_description/launch/view_robot.launch.py

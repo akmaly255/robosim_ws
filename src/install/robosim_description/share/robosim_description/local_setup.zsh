@@ -1,1 +1,0 @@
-/home/rikka/my_ws/src/build/robosim_description/ament_cmake_environment_hooks/local_setup.zsh
